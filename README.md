@@ -38,22 +38,22 @@ Total: **39,854** lines of code across **195** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 12,824 · **Forks**: 479 · **Open issues**: 336 · **Contributors**: 102
+- **Stars**: 12,829 · **Forks**: 479 · **Open issues**: 336 · **Contributors**: 102
 
 ## Totals (cumulative)
 
-- **Releases**: 93 · **Merged PRs**: 489 · **Open PRs**: 15 · **Closed issues**: 235 · **Open issues**: 101 · **Commits**: 658
+- **Releases**: 93 · **Merged PRs**: 489 · **Open PRs**: 16 · **Closed issues**: 235 · **Open issues**: 101 · **Commits**: 658
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 2 | 3 | 1 | 1 | 6 | 6 |
-| last60d | 2026-10-12 | 3 | 4 | 1 | 4 | 17 | 9 |
-| 90d | 2026-09-12 | 5 | 7 | 3 | 4 | 17 | 12 |
-| last180d | 2026-06-14 | 8 | 18 | 6 | 11 | 33 | 26 |
-| 360d | 2025-12-16 | 16 | 128 | 15 | 48 | 50 | 139 |
-| last720d | 2024-12-21 | 33 | 264 | 15 | 82 | 73 | 301 |
+| 30d | 2026-11-12 | 2 | 3 | 2 | 1 | 6 | 6 |
+| last60d | 2026-10-13 | 3 | 4 | 2 | 3 | 16 | 9 |
+| 90d | 2026-09-13 | 5 | 7 | 4 | 4 | 17 | 12 |
+| last180d | 2026-06-15 | 8 | 18 | 7 | 11 | 33 | 26 |
+| 360d | 2025-12-17 | 16 | 128 | 16 | 47 | 50 | 139 |
+| last720d | 2024-12-22 | 32 | 264 | 16 | 82 | 73 | 300 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for gh-dash lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:12:17Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:01:14Z._
