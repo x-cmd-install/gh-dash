@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1340,
       "digest": "sha256:5d5a766a0c3e4e46eb0b67353313431da25bb1da1faab38692ab77e68b906d51",
-      "download_count": 410,
+      "download_count": 423,
       "created_at": "2026-11-30T20:23:12Z",
       "updated_at": "2026-11-30T20:23:12Z",
       "browser_download_url": "https://github.com/dlvhdr/gh-dash/releases/download/v4.27.0/checksums.txt"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 25184928,
       "digest": "sha256:6e83ced6b4dc3f6f61a7c6ec4681d14b97e561c541901dacea89b7c0699d7591",
-      "download_count": 85,
+      "download_count": 87,
       "created_at": "2026-11-30T20:23:09Z",
       "updated_at": "2026-11-30T20:23:11Z",
       "browser_download_url": "https://github.com/dlvhdr/gh-dash/releases/download/v4.27.0/gh-dash_v4.27.0_darwin-amd64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 23709410,
       "digest": "sha256:ed00ad658134bbdd1bbc30ab695a83c0e679c3c5576b834c43477921ed8a1e21",
-      "download_count": 2031,
+      "download_count": 2130,
       "created_at": "2026-11-30T20:23:09Z",
       "updated_at": "2026-11-30T20:23:11Z",
       "browser_download_url": "https://github.com/dlvhdr/gh-dash/releases/download/v4.27.0/gh-dash_v4.27.0_darwin-arm64"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 23179424,
       "digest": "sha256:721069d4bc38edcf1caa976ded95ddf24d3dfbc95375d27d2f60cb6838af7a9a",
-      "download_count": 62,
+      "download_count": 64,
       "created_at": "2026-11-30T20:23:05Z",
       "updated_at": "2026-11-30T20:23:07Z",
       "browser_download_url": "https://github.com/dlvhdr/gh-dash/releases/download/v4.27.0/gh-dash_v4.27.0_linux-386"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 24555680,
       "digest": "sha256:45f9765e1870e4b81c05b4ee7e87449a8222bf589b69f354484709377275ee5f",
-      "download_count": 4723,
+      "download_count": 4990,
       "created_at": "2026-11-30T20:23:07Z",
       "updated_at": "2026-11-30T20:23:09Z",
       "browser_download_url": "https://github.com/dlvhdr/gh-dash/releases/download/v4.27.0/gh-dash_v4.27.0_linux-amd64"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 23003296,
       "digest": "sha256:06628ac22ef30e9e94237b86fad59c4b04ca9154183e54bfc7b9eea105f2eb05",
-      "download_count": 1201,
+      "download_count": 1256,
       "created_at": "2026-11-30T20:23:05Z",
       "updated_at": "2026-11-30T20:23:07Z",
       "browser_download_url": "https://github.com/dlvhdr/gh-dash/releases/download/v4.27.0/gh-dash_v4.27.0_linux-arm64"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 24576160,
       "digest": "sha256:1a2e1cbb2aac60e036f432022c58f142c13dba09ee58c9083164926c600a0315",
-      "download_count": 44,
+      "download_count": 46,
       "created_at": "2026-11-30T20:23:10Z",
       "updated_at": "2026-11-30T20:23:11Z",
       "browser_download_url": "https://github.com/dlvhdr/gh-dash/releases/download/v4.27.0/gh-dash_v4.27.0_linux-arm_7"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 24092160,
       "digest": "sha256:bf7611353a72622a53c4040a0c5b5479ea715a3078493e7d20f7c6edc2958349",
-      "download_count": 26,
+      "download_count": 28,
       "created_at": "2026-11-30T20:23:09Z",
       "updated_at": "2026-11-30T20:23:11Z",
       "browser_download_url": "https://github.com/dlvhdr/gh-dash/releases/download/v4.27.0/gh-dash_v4.27.0_windows-386.exe"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 25477120,
       "digest": "sha256:7345f286b903ab3562c799735d2e0cae268728049971f01520d7aedddc2e0247",
-      "download_count": 334,
+      "download_count": 349,
       "created_at": "2026-11-30T20:23:05Z",
       "updated_at": "2026-11-30T20:23:07Z",
       "browser_download_url": "https://github.com/dlvhdr/gh-dash/releases/download/v4.27.0/gh-dash_v4.27.0_windows-amd64.exe"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 23571456,
       "digest": "sha256:c018b9c2df046844c94141f1c423529196b7e3f7412dcf5363c878b4e507ef81",
-      "download_count": 29,
+      "download_count": 33,
       "created_at": "2026-11-30T20:23:07Z",
       "updated_at": "2026-11-30T20:23:08Z",
       "browser_download_url": "https://github.com/dlvhdr/gh-dash/releases/download/v4.27.0/gh-dash_v4.27.0_windows-arm64.exe"
