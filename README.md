@@ -14,11 +14,11 @@ x install gh-dash
 
 ## Code insight
 
-Total: **41,476** lines of code across **197** files in the top 5 languages.
+Total: **41,144** lines of code across **195** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 29,513 | 1,169 | 4,086 | 145 |
+| Go | 29,181 | 1,105 | 4,018 | 143 |
 | Yaml | 7,596 | 10 | 613 | 18 |
 | Json | 2,337 | 0 | 0 | 8 |
 | TypeScript | 1,385 | 2 | 27 | 20 |
@@ -33,7 +33,7 @@ Total: **41,476** lines of code across **197** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v4.27.0` (2026-11-30)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-18
 - **Assets in release**: 15
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **41,476** lines of code across **197** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 93 · **Merged PRs**: 491 · **Open PRs**: 15 · **Closed issues**: 236 · **Open issues**: 100 · **Commits**: 660
+- **Releases**: 93 · **Merged PRs**: 492 · **Open PRs**: 14 · **Closed issues**: 237 · **Open issues**: 99 · **Commits**: 661
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 3 | 1 | 2 | 4 | 5 |
-| last60d | 2026-10-19 | 2 | 5 | 1 | 4 | 6 | 9 |
-| 90d | 2026-09-19 | 5 | 9 | 3 | 5 | 16 | 14 |
-| last180d | 2026-06-21 | 8 | 19 | 6 | 10 | 30 | 26 |
-| 360d | 2025-12-23 | 15 | 127 | 15 | 47 | 49 | 138 |
-| last720d | 2024-12-28 | 32 | 266 | 15 | 82 | 72 | 302 |
+| 30d | 2026-11-19 | 1 | 4 | 0 | 3 | 3 | 6 |
+| last60d | 2026-10-20 | 2 | 6 | 0 | 5 | 5 | 10 |
+| 90d | 2026-09-20 | 5 | 10 | 2 | 6 | 15 | 15 |
+| last180d | 2026-06-22 | 8 | 20 | 5 | 11 | 28 | 27 |
+| 360d | 2025-12-24 | 15 | 128 | 14 | 48 | 48 | 139 |
+| last720d | 2024-12-29 | 32 | 267 | 14 | 83 | 71 | 303 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for gh-dash lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:15:18Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:33:48Z._
