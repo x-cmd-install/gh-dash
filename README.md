@@ -14,11 +14,11 @@ x install gh-dash
 
 ## Code insight
 
-Total: **41,194** lines of code across **195** files in the top 5 languages.
+Total: **41,170** lines of code across **195** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 29,231 | 1,107 | 4,021 | 143 |
+| Go | 29,207 | 1,107 | 4,011 | 143 |
 | Yaml | 7,596 | 10 | 613 | 18 |
 | Json | 2,337 | 0 | 0 | 8 |
 | TypeScript | 1,385 | 2 | 27 | 20 |
@@ -33,27 +33,27 @@ Total: **41,194** lines of code across **195** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v4.28.0` (2026-12-19)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-22
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 12,854 · **Forks**: 488 · **Open issues**: 336 · **Contributors**: 102
+- **Stars**: 12,852 · **Forks**: 487 · **Open issues**: 336 · **Contributors**: 102
 
 ## Totals (cumulative)
 
-- **Releases**: 94 · **Merged PRs**: 493 · **Open PRs**: 16 · **Closed issues**: 237 · **Open issues**: 99 · **Commits**: 662
+- **Releases**: 94 · **Merged PRs**: 494 · **Open PRs**: 15 · **Closed issues**: 237 · **Open issues**: 99 · **Commits**: 664
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 2 | 4 | 2 | 2 | 3 | 6 |
-| last60d | 2026-10-23 | 3 | 7 | 2 | 5 | 5 | 10 |
-| 90d | 2026-09-23 | 5 | 10 | 3 | 6 | 15 | 14 |
-| last180d | 2026-06-25 | 9 | 21 | 7 | 10 | 28 | 27 |
-| 360d | 2025-12-27 | 16 | 127 | 16 | 46 | 48 | 139 |
-| last720d | 2025-01-01 | 33 | 267 | 16 | 83 | 71 | 304 |
+| 30d | 2026-11-23 | 2 | 5 | 1 | 2 | 3 | 8 |
+| last60d | 2026-10-24 | 3 | 8 | 1 | 5 | 5 | 12 |
+| 90d | 2026-09-24 | 5 | 11 | 2 | 6 | 15 | 16 |
+| last180d | 2026-06-26 | 9 | 22 | 5 | 10 | 28 | 29 |
+| 360d | 2025-12-28 | 16 | 128 | 15 | 45 | 48 | 141 |
+| last720d | 2025-01-02 | 33 | 268 | 15 | 83 | 71 | 305 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for gh-dash lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:54:57Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:23:01Z._
