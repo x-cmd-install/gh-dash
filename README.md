@@ -14,11 +14,11 @@ x install gh-dash
 
 ## Code insight
 
-Total: **41,170** lines of code across **195** files in the top 5 languages.
+Total: **41,247** lines of code across **197** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 29,207 | 1,107 | 4,011 | 143 |
+| Go | 29,284 | 1,122 | 4,021 | 145 |
 | Yaml | 7,596 | 10 | 613 | 18 |
 | Json | 2,337 | 0 | 0 | 8 |
 | TypeScript | 1,385 | 2 | 27 | 20 |
@@ -32,48 +32,48 @@ Total: **41,170** lines of code across **195** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v4.28.0` (2026-12-19)
-- **Last commit**: 2026-12-22
+- **Latest**: `v4.28.1` (2026-12-24)
+- **Last commit**: 2026-12-24
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 12,855 · **Forks**: 487 · **Open issues**: 336 · **Contributors**: 102
+- **Stars**: 12,853 · **Forks**: 487 · **Open issues**: 337 · **Contributors**: 103
 
 ## Totals (cumulative)
 
-- **Releases**: 94 · **Merged PRs**: 494 · **Open PRs**: 15 · **Closed issues**: 237 · **Open issues**: 99 · **Commits**: 664
+- **Releases**: 95 · **Merged PRs**: 495 · **Open PRs**: 14 · **Closed issues**: 238 · **Open issues**: 99 · **Commits**: 665
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 5 | 1 | 2 | 3 | 8 |
-| last60d | 2026-10-25 | 3 | 8 | 1 | 5 | 5 | 12 |
-| 90d | 2026-09-25 | 5 | 11 | 2 | 6 | 15 | 16 |
-| last180d | 2026-06-27 | 9 | 22 | 5 | 10 | 28 | 29 |
-| 360d | 2025-12-29 | 16 | 128 | 14 | 45 | 48 | 141 |
-| last720d | 2025-01-03 | 33 | 268 | 15 | 83 | 71 | 305 |
+| 30d | 2026-11-25 | 3 | 6 | 0 | 2 | 3 | 9 |
+| last60d | 2026-10-26 | 4 | 9 | 0 | 5 | 6 | 13 |
+| 90d | 2026-09-26 | 6 | 12 | 1 | 6 | 16 | 17 |
+| last180d | 2026-06-28 | 10 | 23 | 4 | 11 | 28 | 30 |
+| 360d | 2025-12-30 | 17 | 129 | 13 | 46 | 48 | 142 |
+| last720d | 2025-01-04 | 34 | 265 | 14 | 84 | 71 | 306 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.0/checksums.txt) | 1.3 KiB | `other` |
-| [gh-dash_v4.28.0_android-arm64](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.0/gh-dash_v4.28.0_android-arm64) | 24.1 MiB | `other` |
-| [gh-dash_v4.28.0_darwin-amd64](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.0/gh-dash_v4.28.0_darwin-amd64) | 24.1 MiB | `native/darwin/x64` |
-| [gh-dash_v4.28.0_darwin-arm64](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.0/gh-dash_v4.28.0_darwin-arm64) | 22.7 MiB | `native/darwin/arm64` |
-| [gh-dash_v4.28.0_freebsd-386](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.0/gh-dash_v4.28.0_freebsd-386) | 22.0 MiB | `other` |
-| [gh-dash_v4.28.0_freebsd-amd64](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.0/gh-dash_v4.28.0_freebsd-amd64) | 23.4 MiB | `other` |
-| [gh-dash_v4.28.0_freebsd-arm64](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.0/gh-dash_v4.28.0_freebsd-arm64) | 21.9 MiB | `other` |
-| [gh-dash_v4.28.0_freebsd-arm_7](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.0/gh-dash_v4.28.0_freebsd-arm_7) | 23.4 MiB | `other` |
-| [gh-dash_v4.28.0_linux-386](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.0/gh-dash_v4.28.0_linux-386) | 22.2 MiB | `other` |
-| [gh-dash_v4.28.0_linux-amd64](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.0/gh-dash_v4.28.0_linux-amd64) | 23.5 MiB | `native/linux/x64` |
-| [gh-dash_v4.28.0_linux-arm64](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.0/gh-dash_v4.28.0_linux-arm64) | 21.9 MiB | `native/linux/arm64` |
-| [gh-dash_v4.28.0_linux-arm_7](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.0/gh-dash_v4.28.0_linux-arm_7) | 23.5 MiB | `native/linux/arm` |
-| [gh-dash_v4.28.0_windows-386.exe](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.0/gh-dash_v4.28.0_windows-386.exe) | 23.0 MiB | `native/win/x64` |
-| [gh-dash_v4.28.0_windows-amd64.exe](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.0/gh-dash_v4.28.0_windows-amd64.exe) | 24.4 MiB | `native/win/x64` |
-| [gh-dash_v4.28.0_windows-arm64.exe](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.0/gh-dash_v4.28.0_windows-arm64.exe) | 22.5 MiB | `native/win/arm64` |
+| [checksums.txt](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.1/checksums.txt) | 1.3 KiB | `other` |
+| [gh-dash_v4.28.1_android-arm64](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.1/gh-dash_v4.28.1_android-arm64) | 24.1 MiB | `other` |
+| [gh-dash_v4.28.1_darwin-amd64](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.1/gh-dash_v4.28.1_darwin-amd64) | 24.1 MiB | `native/darwin/x64` |
+| [gh-dash_v4.28.1_darwin-arm64](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.1/gh-dash_v4.28.1_darwin-arm64) | 22.7 MiB | `native/darwin/arm64` |
+| [gh-dash_v4.28.1_freebsd-386](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.1/gh-dash_v4.28.1_freebsd-386) | 22.0 MiB | `other` |
+| [gh-dash_v4.28.1_freebsd-amd64](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.1/gh-dash_v4.28.1_freebsd-amd64) | 23.4 MiB | `other` |
+| [gh-dash_v4.28.1_freebsd-arm64](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.1/gh-dash_v4.28.1_freebsd-arm64) | 21.9 MiB | `other` |
+| [gh-dash_v4.28.1_freebsd-arm_7](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.1/gh-dash_v4.28.1_freebsd-arm_7) | 23.4 MiB | `other` |
+| [gh-dash_v4.28.1_linux-386](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.1/gh-dash_v4.28.1_linux-386) | 22.2 MiB | `other` |
+| [gh-dash_v4.28.1_linux-amd64](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.1/gh-dash_v4.28.1_linux-amd64) | 23.5 MiB | `native/linux/x64` |
+| [gh-dash_v4.28.1_linux-arm64](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.1/gh-dash_v4.28.1_linux-arm64) | 21.9 MiB | `native/linux/arm64` |
+| [gh-dash_v4.28.1_linux-arm_7](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.1/gh-dash_v4.28.1_linux-arm_7) | 23.4 MiB | `native/linux/arm` |
+| [gh-dash_v4.28.1_windows-386.exe](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.1/gh-dash_v4.28.1_windows-386.exe) | 23.0 MiB | `native/win/x64` |
+| [gh-dash_v4.28.1_windows-amd64.exe](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.1/gh-dash_v4.28.1_windows-amd64.exe) | 24.4 MiB | `native/win/x64` |
+| [gh-dash_v4.28.1_windows-arm64.exe](https://github.com/dlvhdr/gh-dash/releases/download/v4.28.1/gh-dash_v4.28.1_windows-arm64.exe) | 22.5 MiB | `native/win/arm64` |
 
 ## Improve this data
 
@@ -84,4 +84,4 @@ Install metadata for gh-dash lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:33:17Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:41:41Z._
